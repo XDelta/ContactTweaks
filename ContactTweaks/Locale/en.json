@@ -1,0 +1,8 @@
+{
+  "localeCode": "en",
+  "authors": ["Delta"],
+  "messages": {
+    "ContactsTweaks.Profile.PinContact": "Pin Contact",
+    "ContactsTweaks.Profile.UnpinContact": "Unpin Contact"
+  }
+}

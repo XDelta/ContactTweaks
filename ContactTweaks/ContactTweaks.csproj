@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
 		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-		<TargetFramework>net10.0</TargetFramework>
+		<TargetFramework>net11.0</TargetFramework>
 		<LangVersion>14.0</LangVersion>
 		<Nullable>enable</Nullable>
 		<ImplicitUsings>enable</ImplicitUsings>
@@ -14,16 +14,21 @@
 		<ResonitePath>$(MSBuildThisFileDirectory)Resonite/</ResonitePath>
 		<ResonitePath Condition="Exists('C:\Program Files (x86)\Steam\steamapps\common\Resonite\')">C:\Program Files (x86)\Steam\steamapps\common\Resonite\</ResonitePath>
 		<ResonitePath Condition="Exists('$(HOME)/.steam/steam/steamapps/common/Resonite/')">$(HOME)/.steam/steam/steamapps/common/Resonite/</ResonitePath>
+	
+		<ResonitePath Condition="Exists('R:\SteamLibrary\steamapps\common\Resonite\')">R:\SteamLibrary\steamapps\common\Resonite\</ResonitePath>
 	</PropertyGroup>
 
 	<ItemDefinitionGroup>
-		<Reference Private="False"/>
+		<Reference Private="False" />
 	</ItemDefinitionGroup>
 	
 	<ItemGroup>
-		<PackageReference Include="ResoniteModLoader" Version="5.0.2" />
-		<PackageReference Include="Lib.Harmony" Version="2.4.3" />
+		<PackageReference Include="ResoniteModLoader" Version="5.0.5" />
+		<PackageReference Include="Lib.Harmony" Version="3.0.0-rc.9" />
 		<Reference Include="FrooxEngine" HintPath="$(ResonitePath)FrooxEngine.dll" />
+		<Reference Include="Elements.Core" HintPath="$(ResonitePath)Elements.Core.dll" />
+		<Reference Include="SkyFrost.Base" HintPath="$(ResonitePath)SkyFrost.Base.dll" />
+		<Reference Include="SkyFrost.Base.Models" HintPath="$(ResonitePath)SkyFrost.Base.Models.dll" />
 	</ItemGroup>
 
 	<ItemGroup>
